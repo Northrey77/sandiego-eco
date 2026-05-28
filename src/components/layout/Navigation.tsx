@@ -10,6 +10,7 @@ const links = [
   { href: '/beaches', label: 'Beaches' },
   { href: '/eco-businesses', label: 'Eco Businesses' },
   { href: '/sustainable-living', label: 'Living' },
+  { href: '/articles', label: 'Journal' },
   { href: '/about', label: 'About' },
 ]
 
